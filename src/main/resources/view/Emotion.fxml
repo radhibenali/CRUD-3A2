@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml" fx:controller="org.example.controller.EmotionController" prefWidth="600" prefHeight="400">
+
+    <Label text="Liste des émotions" layoutX="20" layoutY="10" />
+
+    <TableView fx:id="tableEmotions" layoutX="20" layoutY="40" prefWidth="560" prefHeight="200">
+        <columns>
+            <TableColumn fx:id="colId" text="ID" />
+            <TableColumn fx:id="colHumeur" text="Humeur" />
+            <TableColumn fx:id="colStress" text="Stress" />
+            <TableColumn fx:id="colSommeil" text="Sommeil" />
+            <TableColumn fx:id="colNotes" text="Notes" />
+        </columns>
+    </TableView>
+
+    <Label text="Humeur:" layoutX="20" layoutY="260"/>
+    <TextField fx:id="txtHumeur" layoutX="100" layoutY="260" prefWidth="80"/>
+
+    <Label text="Stress:" layoutX="200" layoutY="260"/>
+    <TextField fx:id="txtStress" layoutX="260" layoutY="260" prefWidth="80"/>
+
+    <Label text="Sommeil:" layoutX="360" layoutY="260"/>
+    <TextField fx:id="txtSommeil" layoutX="420" layoutY="260" prefWidth="80"/>
+
+    <Label text="Notes:" layoutX="20" layoutY="300"/>
+    <TextField fx:id="txtNotes" layoutX="100" layoutY="300" prefWidth="400"/>
+
+    <Button text="Ajouter" layoutX="100" layoutY="340" onAction="#handleAjouter"/>
+    <Button text="Supprimer" layoutX="200" layoutY="340" onAction="#handleSupprimer"/>
+    <Button text="Voir Historique" layoutX="300" layoutY="340" onAction="#handleAfficherHistorique"/>
+
+    <Label text="Score Mental:" layoutX="360" layoutY="340"/>
+    <Label fx:id="lblScore" layoutX="460" layoutY="340"/>
+
+</AnchorPane>

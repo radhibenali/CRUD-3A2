@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/20"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="org.example.controller.EmotionController">
+
+    <!-- Main container -->
+    <VBox spacing="10" padding="10">
+
+        <!-- Form Inputs -->
+        <GridPane hgap="10" vgap="10">
+            <Label text="Humeur:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+            <TextField fx:id="txtHumeur" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+            <Label text="Stress:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+            <TextField fx:id="txtStress" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+            <Label text="Sommeil:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+            <TextField fx:id="txtSommeil" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+            <Label text="Notes:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+            <TextField fx:id="txtNotes" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+        </GridPane>
+
+        <!-- Buttons -->
+        <HBox spacing="10">
+            <Button text="Ajouter" fx:id="btnAjouter" onAction="#handleAjouter"/>
+            <Button text="Supprimer" fx:id="btnSupprimer" onAction="#handleSupprimer"/>
+            <Button text="Calculer Score" fx:id="btnScore" onAction="#handleCalculerScore"/>
+        </HBox>
+
+        <!-- TableView to display emotions -->
+        <TableView fx:id="tableEmotions" prefHeight="200">
+            <columns>
+                <TableColumn fx:id="colId" text="ID" prefWidth="50"/>
+                <TableColumn fx:id="colHumeur" text="Humeur" prefWidth="80"/>
+                <TableColumn fx:id="colStress" text="Stress" prefWidth="80"/>
+                <TableColumn fx:id="colSommeil" text="Sommeil" prefWidth="80"/>
+                <TableColumn fx:id="colNotes" text="Notes" prefWidth="200"/>
+            </columns>
+        </TableView>
+
+    </VBox>
+</AnchorPane>

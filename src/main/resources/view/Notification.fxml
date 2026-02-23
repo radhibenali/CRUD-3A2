@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/20"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="org.example.controller.NotificationController">
+
+    <VBox spacing="10">
+        <padding>
+            <Insets top="10" right="10" bottom="10" left="10"/>
+        </padding>
+
+        <!-- Input Form -->
+        <GridPane hgap="10" vgap="10">
+            <Label text="Type:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+            <TextField fx:id="txtType" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+            <Label text="Message:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+            <TextField fx:id="txtMessage" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+        </GridPane>
+
+        <!-- Buttons -->
+        <HBox spacing="10">
+            <Button text="Ajouter" fx:id="btnAjouter" onAction="#handleAjouter"/>
+            <Button text="Supprimer" fx:id="btnSupprimer" onAction="#handleSupprimer"/>
+            <Button text="Marquer comme lue" fx:id="btnMarquerLue" onAction="#handleMarquerLue"/>
+        </HBox>
+
+        <!-- TableView -->
+        <TableView fx:id="tableNotifications" prefHeight="200">
+            <columns>
+                <TableColumn fx:id="colId" text="ID" prefWidth="50"/>
+                <TableColumn fx:id="colType" text="Type" prefWidth="100"/>
+                <TableColumn fx:id="colMessage" text="Message" prefWidth="200"/>
+                <TableColumn fx:id="colStatus" text="Status" prefWidth="80"/>
+                <TableColumn fx:id="colCreatedAt" text="Date" prefWidth="150"/>
+            </columns>
+        </TableView>
+
+    </VBox>
+</AnchorPane>
