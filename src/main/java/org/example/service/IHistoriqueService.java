@@ -12,4 +12,6 @@ public interface IHistoriqueService {
     List<Historique> getAllHistorique();
 
     Historique getHistoriqueById(int id);
+
+    void modifierHistorique(Historique historique);
 }
